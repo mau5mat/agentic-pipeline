@@ -2,6 +2,8 @@
 
 A chain of specialist AI agents that takes a feature from spec to PR with minimal intervention between stages.
 
+> **Status: kept for reference, no longer how I work.** I built this early in the year to get better output from coding agents, which were then weaker at long, multi-step work. Splitting a feature into planned stages with gates and a shared WorkItem was a way to supply structure the agent could not yet supply for itself. As the agents improved they began doing that lifting at a higher standard on their own, so I moved to giving a single agent the whole task and asking it to verify real behaviour with evidence. I am not attached to the harness. The reasoning behind its design choices is still in `docs/`, and I left the repo up because the choices and the decision to move off it are both worth seeing.
+
 ---
 
 ## How it works
